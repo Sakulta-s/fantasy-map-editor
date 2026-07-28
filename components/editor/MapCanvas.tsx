@@ -459,7 +459,13 @@ export default function MapCanvas() {
       try {
         exportStageToPNG(stage, project);
       } catch (error) {
+        // Sessiz kalmak en kötüsü: kullanıcı PNG'ye basar, hiçbir şey inmez ve
+        // uygulamanın bozuk olduğunu sanar. Hatayı görünür kılıyoruz.
         console.error(error);
+        window.alert(
+          'PNG oluşturulamadı. Harita çok büyükse tarayıcı bellek sınırına takılmış olabilir — ' +
+            'harita boyutunu küçültüp tekrar dene. Çalışman etkilenmedi.',
+        );
       } finally {
         setExporting(false);
       }
