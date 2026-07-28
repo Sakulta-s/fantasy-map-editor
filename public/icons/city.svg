@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="192" height="192">
+  <g fill="#e8d9b0" stroke="#3d2b1f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- sol bina -->
+    <path d="M 6 56 L 6 38 L 18 38 L 18 56 Z"/>
+    <!-- kubbeli merkez bina -->
+    <path d="M 22 56 L 22 34 Q 32 22 42 34 L 42 56 Z"/>
+    <!-- sağ kule -->
+    <path d="M 46 56 L 46 28 L 58 28 L 58 56 Z"/>
+  </g>
+  <g fill="none" stroke="#3d2b1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- çatı sırtları -->
+    <path d="M 4 38 L 12 31 L 20 38"/>
+    <path d="M 44 28 L 52 21 L 60 28"/>
+    <!-- kubbe tepesi -->
+    <path d="M 32 26 L 32 18"/>
+    <!-- pencereler -->
+    <path d="M 10 44 L 10 49"/>
+    <path d="M 14 44 L 14 49"/>
+    <path d="M 52 36 L 52 41"/>
+    <path d="M 28 56 L 28 46 Q 32 42 36 46 L 36 56"/>
+  </g>
+</svg>

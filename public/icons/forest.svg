@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="192" height="192">
+  <g fill="none" stroke="#3d2b1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 14 54 L 14 44"/>
+    <path d="M 32 56 L 32 42"/>
+    <path d="M 50 54 L 50 44"/>
+  </g>
+  <g fill="#e8d9b0" stroke="#3d2b1f" stroke-width="2.4" stroke-linejoin="round">
+    <!-- sol ağaç -->
+    <path d="M 14 16 L 24 34 L 19 34 L 26 46 L 2 46 L 9 34 L 4 34 Z"/>
+    <!-- sağ ağaç -->
+    <path d="M 50 16 L 60 34 L 55 34 L 62 46 L 38 46 L 45 34 L 40 34 Z"/>
+    <!-- ortadaki (öndeki) ağaç -->
+    <path d="M 32 10 L 44 32 L 38 32 L 46 46 L 18 46 L 26 32 L 20 32 Z"/>
+  </g>
+</svg>

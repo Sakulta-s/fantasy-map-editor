@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="192" height="192">
+  <g fill="none" stroke="#3d2b1f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- çapa gövdesi -->
+    <path d="M 32 18 L 32 50"/>
+    <!-- çapa halkası -->
+    <circle cx="32" cy="13" r="5" fill="#e8d9b0"/>
+    <!-- yatay kol -->
+    <path d="M 20 24 L 44 24"/>
+    <!-- alt kanca -->
+    <path d="M 13 36 Q 13 52 32 52 Q 51 52 51 36"/>
+    <path d="M 13 36 L 8 40"/>
+    <path d="M 13 36 L 18 40"/>
+    <path d="M 51 36 L 46 40"/>
+    <path d="M 51 36 L 56 40"/>
+  </g>
+</svg>
